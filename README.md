@@ -76,10 +76,10 @@ Currently, I’m focusing on:
 
 ## 🧩 Other Highlights
 
-* 💬 Conducted multiple ML concept refreshers (Feature Scaling, Gradient Descent, Activation Functions).
-* 🧪 Experimented with **API migration** for OpenAI SDK and real-time GPT pipelines.
-* 🏗️ Built a custom React + JS project to handle **simultaneous video playback** for model comparison.
-* 💼 Explored **data science roles** at AI-native startups like *Stylumia* and *Expedia Group*.
+*  Conducted multiple ML concept refreshers (Feature Scaling, Gradient Descent, Activation Functions).
+*  Experimented with **API migration** for OpenAI SDK and real-time GPT pipelines.
+*  Created an **RAG architecture** to access the information asap
+
 
 
 
