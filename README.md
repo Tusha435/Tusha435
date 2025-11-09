@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Tushar Sinha
 
-🎯 **Data Analyst | Computer Vision & Generative AI Enthusiast | Building Smart AI Pipelines**
+🎯 **Data Scientist | Computer Vision & Generative AI Enthusiast | Building Smart AI Pipelines**
 
 ---
 
