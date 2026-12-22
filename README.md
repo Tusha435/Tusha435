@@ -1,70 +1,83 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-  <img src="./banner-light.svg" alt="Tushar Sinha. I build AI that shows its work." width="100%">
+  <img src="./banner-light.svg" alt="Tushar Sinha, AI/ML Engineer. I build AI that shows its work." width="100%">
 </picture>
 
-I'm an AI/ML Engineer at **ClearQuote**, a vehicle inspection platform. I build **CQ Assistant**, the multi-tenant chatbot its customers use to ask questions of their inspection data. I also built the company's **MCP server**, so clients can query that data from their own chatbots.
+I build LLM agents, retrieval systems and computer vision, and take them from first idea to production.
 
-Outside work I build computer vision systems and tools that make AI easier to inspect.
+At **ClearQuote**, a vehicle inspection platform, I build and maintain **CQ Assistant**, a multi-tenant chatbot that answers customers' questions about their inspection data. I also built its **MCP server**, which lets clients query that data from their own chatbots.
 
-[LinkedIn](https://www.linkedin.com/in/tushar-sinha-914883246/) · [tushar.sinha.435@gmail.com](mailto:tushar.sinha.435@gmail.com) · Kota, India
+**[Email me](mailto:tushar.sinha.435@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/tushar-sinha-914883246/)** · Kota, India
 
-## EXplodium: see why Claude Code did that
+## Selected work
+
+### [EXplodium](https://github.com/Tusha435/EXplodium)
+
+**See what Claude Code did, why, and what it cost.** A live local dashboard that records every step a coding agent takes. When a prompt stalls, it shows where and drafts a leaner one.
 
 <a href="https://github.com/Tusha435/EXplodium">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./explodium-dark.png">
-    <img src="./explodium-light.png" alt="EXplodium dashboard: a timeline of one Claude Code session, with lanes for you, the model, tools, network and problems" width="100%">
+    <img src="./explodium-light.png" alt="EXplodium timeline of one Claude Code session, showing model requests, tool calls, network activity and failures on a single clock" width="100%">
   </picture>
 </a>
 
-A coding agent makes dozens of decisions you never see. [**EXplodium**](https://github.com/Tusha435/EXplodium) records each one on a live local dashboard: what Claude Code did, the reasoning behind it, how long it took and what it cost. When a prompt stalls, it shows where and drafts a leaner one.
+Runs on Python 3.9+ with no packages to install, and doesn't proxy your traffic. `Python` `SQLite` `OpenTelemetry`
 
-It needs Python 3.9+ and nothing else. No packages, no proxying your traffic.
+### [Project Screens](https://github.com/Tusha435/Project_Screens)
 
-```bash
-git clone https://github.com/Tusha435/EXplodium
-python3 EXplodium/install.py /path/to/your/project
+**A story reader that knows when not to show a picture.** It scores every paragraph, illustrates only the moments that matter, and shows fewer pictures as you read on. Every choice comes with its reason.
+
+<a href="https://github.com/Tusha435/Project_Screens">
+  <img src="./project-screens.png" alt="Project Screens showing a story about Deep Blue and Kasparov, with a score under each paragraph and the reason a scene was illustrated" width="100%">
+</a>
+
+Works offline, or with Claude for scoring and OpenAI or local diffusion models for images. `Python` `Claude` `Diffusers`
+
+### [Volleyball Analysis](https://github.com/Tusha435/Volleyball-Analysis)
+
+**Tracks players, referees and the ball while the camera moves.** It measures camera motion first, so the net and referee zones stay in the right place when the shot pans.
+
+```mermaid
+flowchart LR
+  A[Video frame] --> B[Estimate<br>camera motion]
+  B --> C[Move net and<br>referee zones]
+  C --> D[Detect with YOLO,<br>segment with SAM 2]
+  D --> E[Track with Kalman<br>and Hungarian matching]
+  E --> F[Assign teams]
 ```
 
-## Computer vision
+`YOLO` `SAM 2` `OpenCV` `Kalman filter`
 
-| Project | What it does and how |
-|:--|:--|
-| [**Volleyball Analysis**](https://github.com/Tusha435/Volleyball-Analysis) | Tracks players, referees and the ball in match video, and sorts players into teams. The camera moves, so it estimates a homography between frames to keep the net and referee zones in place. Kalman filters and Hungarian matching hold the IDs. |
-| [**Football Player Re-ID**](https://github.com/Tusha435/Football_Id_Matching) | Keeps each footballer's ID through occlusions by combining motion prediction, jersey colour and a limit on how far a player can move between frames. The [technical report](https://github.com/Tusha435/Football_Id_Matching/blob/main/tracking-report.md) covers what worked and what didn't. |
-| [**Detector Comparison**](https://github.com/Tusha435/Explorium_Computer_Vision) | Puts SSD, Faster R-CNN, YOLOv8, YOLOv11 and DETR behind one interface, so you can run them on the same image or video and compare. |
-| [**Computer Vision for All**](https://github.com/Tusha435/Computer_Vision_for_all) | A learning toolkit that runs from filters and Fourier transforms to feature matching, classical ML, and document, face and gesture projects. |
+## More projects
 
-## Agents and RAG
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [**Ultimate RAG**](https://github.com/Tusha435/Ultimate_RAG) | Searches technical PDFs by meaning, keyword and formula, then fuses the rankings | FAISS, SymPy, Flask |
+| [**Agentic Problem Solver**](https://github.com/Tusha435/Agentic_Problem_Solver) | Streams Class 9 maths solutions step by step, with the algebra done by SymPy | FastAPI, React, SymPy |
+| [**Football Player Re-ID**](https://github.com/Tusha435/Football_Id_Matching) | Keeps player IDs through occlusions, with a [technical report](https://github.com/Tusha435/Football_Id_Matching/blob/main/tracking-report.md) | YOLO, Kalman filter |
+| [**Detector Comparison**](https://github.com/Tusha435/Explorium_Computer_Vision) | Runs SSD, Faster R-CNN, YOLO and DETR on the same image or video | Python, OpenCV |
+| [**Mental Wellness Bot**](https://github.com/Tusha435/Mental_health_CB) | Plans, retrieves, answers, then reviews its own answer | LangGraph, ChromaDB |
+| [**Stock Prediction Platform**](https://github.com/Tusha435/News_Sentiment_Analysis) | Models stock movement from prices, fundamentals and news sentiment | XGBoost, FastAPI, React |
+| [**NOVA**](https://github.com/Tusha435/nova-tshirt-studio) | Turns a prompt into a T-shirt you can see in 3D and try on from a photo | LangChain, React Three Fiber |
+| [**FinBuddy**](https://github.com/Tusha435/FinBuddy) | Coaches young Indians on saving, goals and emergency funds | LangChain, Flask, React |
+| [**Computer Vision for All**](https://github.com/Tusha435/Computer_Vision_for_all) | Teaches vision from image filters to face and gesture projects | OpenCV, FastAPI |
+| [**Spark vs Blaze**](https://github.com/Tusha435/JUMD) | A two-player browser fighting game with no game engine | JavaScript |
 
-| Project | What it does and how |
-|:--|:--|
-| [**Agentic Problem Solver**](https://github.com/Tusha435/Agentic_Problem_Solver) | Streams Class 9 maths solutions step by step, like a teacher at a whiteboard. Classifier, planner, solver and teacher stages, with SymPy doing the algebra. Works without an API key. |
-| [**Ultimate RAG**](https://github.com/Tusha435/Ultimate_RAG) | Searches technical PDFs, including their formulas, tables and diagrams. Meaning, keyword and formula searches run separately, then rank fusion merges the results. |
-| [**Mental Wellness Bot**](https://github.com/Tusha435/Mental_health_CB) | A LangGraph agent that plans, retrieves, answers, then reviews its own answer. You can add your own documents and web pages to its knowledge base. |
-
-## Products and experiments
-
-| Project | What it does and how |
-|:--|:--|
-| [**Project Screens**](https://github.com/Tusha435/Project_Screens) | A story reader that illustrates only the moments that matter, starting with Deep Blue vs Kasparov. It scores every paragraph, shows fewer pictures as you read on, and explains each choice in a "Why?" view. |
-| [**Stock Prediction Platform**](https://github.com/Tusha435/News_Sentiment_Analysis) | Combines price history, company fundamentals and news sentiment to model stock movement. Uses XGBoost and random forests, validated in time order, with a FastAPI and React dashboard. |
-| [**NOVA**](https://github.com/Tusha435/nova-tshirt-studio) | Turns a text prompt into a T-shirt design you can see in 3D and try on from a photo. Two LangChain tools behind an agent, with a React Three Fiber storefront. |
-| [**FinBuddy**](https://github.com/Tusha435/FinBuddy) | A money coach for young Indians, with goal planning, an emergency fund calculator, savings forecasts and an AI chat. |
-| [**Spark vs Blaze**](https://github.com/Tusha435/JUMD) | A two-player stick-figure fighting game in the browser. About 1,500 lines of plain JavaScript, with no game engine. |
-
-## Built, but not on GitHub yet
+<details>
+<summary><b>Built, but not on GitHub yet</b></summary>
+<br>
 
 - **Ragator:** a WhatsApp tutor that answers from course material, replies with audio and caches similar questions.
 - **VideoGraph:** a video summariser built with LangGraph, Whisper and FastAPI.
 - **VERBA:** a physics sandbox game where you write rules in plain language and an LLM compiles them into the world.
 - **Knowing when to stop:** an experiment that ends an LLM's answer when its end-of-text probability spikes. It cut output by about 27% on Qwen2.5-0.5B and 81% on SmolLM2-360M. I haven't published a quality comparison yet.
 
-## Everything else
+</details>
 
 <details>
-<summary><b>Smaller builds, take-home projects, data analysis and coursework</b></summary>
+<summary><b>Smaller builds, take-home projects and coursework</b></summary>
+<br>
 
 **Smaller builds**
 
@@ -100,15 +113,20 @@ python3 EXplodium/install.py /path/to/your/project
 
 </details>
 
-## What I work with
+## Skills
 
-**LLM systems:** LangGraph, LangChain, RAG, MCP, ChromaDB, FAISS<br>
-**Machine learning:** scikit-learn, XGBoost, PyTorch<br>
-**Computer vision:** YOLO, RT-DETR, SAM 2, OpenCV, DeepSORT, ByteTrack<br>
-**Backend and data:** Python, FastAPI, Flask, PostgreSQL, ClickHouse, Docker, Azure
+| Area | Tools |
+|:--|:--|
+| **LLM systems** | LangGraph, LangChain, RAG, MCP, ChromaDB, FAISS |
+| **Computer vision** | YOLO, RT-DETR, SAM 2, OpenCV, DeepSORT, ByteTrack |
+| **Machine learning** | PyTorch, scikit-learn, XGBoost |
+| **Backend and data** | Python, FastAPI, Flask, PostgreSQL, ClickHouse, Docker, Azure |
 
-## Before this
+## Experience
 
-Before ClearQuote I was a Junior Data Scientist at Motion Education, where I built RAG chatbots for students. I've also worked as a data analyst at Coditro and a software engineer at Sony India Software Center.
+- **ClearQuote**, AI/ML Engineer (current)
+- **Motion Education**, Junior Data Scientist: RAG chatbots for students
+- **Coditro**, Data Analyst
+- **Sony India Software Center**, Software Engineer
 
-If you're working on agents, tracking or making AI easier to inspect, [email me](mailto:tushar.sinha.435@gmail.com).
+**Working on agents, retrieval or computer vision? [Let's talk](mailto:tushar.sinha.435@gmail.com).**
