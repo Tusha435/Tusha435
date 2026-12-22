@@ -27,21 +27,45 @@ git clone https://github.com/Tusha435/EXplodium
 python3 EXplodium/install.py /path/to/your/project
 ```
 
-## More things I've built
+## Computer vision
 
-| Project | What it does | The interesting part |
-|:--|:--|:--|
-| [**Volleyball Analysis**](https://github.com/Tusha435/Volleyball-Analysis) | Tracks players, referees and the ball in match video, and sorts players into teams | The camera moves, so it estimates a homography between frames to keep the net and referee zones in place. Kalman filters and Hungarian matching hold the IDs |
-| [**Project Screens**](https://github.com/Tusha435/Project_Screens) | A story reader that illustrates only the moments that matter, starting with Deep Blue vs Kasparov | It scores every paragraph, then shows fewer pictures as you read on. A "Why?" view explains each choice |
-| [**Agentic Problem Solver**](https://github.com/Tusha435/Agentic_Problem_Solver) | Streams Class 9 maths solutions step by step, like a teacher at a whiteboard | Classifier, planner, solver and teacher stages, with SymPy doing the algebra. Works without an API key |
-| [**Ultimate RAG**](https://github.com/Tusha435/Ultimate_RAG) | Searches technical PDFs, including their formulas, tables and diagrams | Meaning, keyword and formula searches run separately, then rank fusion merges the results |
-| [**NOVA**](https://github.com/Tusha435/nova-tshirt-studio) | Turns a text prompt into a T-shirt design you can see in 3D and try on from a photo | Two LangChain tools behind an agent, with a React Three Fiber storefront |
-| [**Spark vs Blaze**](https://github.com/Tusha435/JUMD) | A two-player stick-figure fighting game in the browser | About 1,500 lines of plain JavaScript, with no game engine |
+| Project | What it does and how |
+|:--|:--|
+| [**Volleyball Analysis**](https://github.com/Tusha435/Volleyball-Analysis) | Tracks players, referees and the ball in match video, and sorts players into teams. The camera moves, so it estimates a homography between frames to keep the net and referee zones in place. Kalman filters and Hungarian matching hold the IDs. |
+| [**Football Player Re-ID**](https://github.com/Tusha435/Football_Id_Matching) | Keeps each footballer's ID through occlusions by combining motion prediction, jersey colour and a limit on how far a player can move between frames. The [technical report](https://github.com/Tusha435/Football_Id_Matching/blob/main/tracking-report.md) covers what worked and what didn't. |
+| [**Detector Comparison**](https://github.com/Tusha435/Explorium_Computer_Vision) | Puts SSD, Faster R-CNN, YOLOv8, YOLOv11 and DETR behind one interface, so you can run them on the same image or video and compare. |
+| [**Computer Vision for All**](https://github.com/Tusha435/Computer_Vision_for_all) | A learning toolkit that runs from filters and Fourier transforms to feature matching, classical ML, and document, face and gesture projects. |
+
+## Agents and RAG
+
+| Project | What it does and how |
+|:--|:--|
+| [**Agentic Problem Solver**](https://github.com/Tusha435/Agentic_Problem_Solver) | Streams Class 9 maths solutions step by step, like a teacher at a whiteboard. Classifier, planner, solver and teacher stages, with SymPy doing the algebra. Works without an API key. |
+| [**Ultimate RAG**](https://github.com/Tusha435/Ultimate_RAG) | Searches technical PDFs, including their formulas, tables and diagrams. Meaning, keyword and formula searches run separately, then rank fusion merges the results. |
+| [**Mental Wellness Bot**](https://github.com/Tusha435/Mental_health_CB) | A LangGraph agent that plans, retrieves, answers, then reviews its own answer. You can add your own documents and web pages to its knowledge base. |
+
+## Products and experiments
+
+| Project | What it does and how |
+|:--|:--|
+| [**Project Screens**](https://github.com/Tusha435/Project_Screens) | A story reader that illustrates only the moments that matter, starting with Deep Blue vs Kasparov. It scores every paragraph, shows fewer pictures as you read on, and explains each choice in a "Why?" view. |
+| [**Stock Prediction Platform**](https://github.com/Tusha435/News_Sentiment_Analysis) | Combines price history, company fundamentals and news sentiment to model stock movement. Uses XGBoost and random forests, validated in time order, with a FastAPI and React dashboard. |
+| [**NOVA**](https://github.com/Tusha435/nova-tshirt-studio) | Turns a text prompt into a T-shirt design you can see in 3D and try on from a photo. Two LangChain tools behind an agent, with a React Three Fiber storefront. |
+| [**FinBuddy**](https://github.com/Tusha435/FinBuddy) | A money coach for young Indians, with goal planning, an emergency fund calculator, savings forecasts and an AI chat. |
+| [**Spark vs Blaze**](https://github.com/Tusha435/JUMD) | A two-player stick-figure fighting game in the browser. About 1,500 lines of plain JavaScript, with no game engine. |
+
+## Built, but not on GitHub yet
+
+- **Ragator:** a WhatsApp tutor that answers from course material, replies with audio and caches similar questions.
+- **VideoGraph:** a video summariser built with LangGraph, Whisper and FastAPI.
+- **VERBA:** a physics sandbox game where you write rules in plain language and an LLM compiles them into the world.
+- **Knowing when to stop:** an experiment that ends an LLM's answer when its end-of-text probability spikes. It cut output by about 27% on Qwen2.5-0.5B and 81% on SmolLM2-360M. I haven't published a quality comparison yet.
 
 ## What I work with
 
 **LLM systems:** LangGraph, LangChain, RAG, MCP, ChromaDB, FAISS<br>
-**Computer vision:** PyTorch, YOLO, RT-DETR, SAM 2, OpenCV, DeepSORT, ByteTrack<br>
+**Machine learning:** scikit-learn, XGBoost, PyTorch<br>
+**Computer vision:** YOLO, RT-DETR, SAM 2, OpenCV, DeepSORT, ByteTrack<br>
 **Backend and data:** Python, FastAPI, Flask, PostgreSQL, ClickHouse, Docker, Azure
 
 ## Before this
