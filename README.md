@@ -1,106 +1,51 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+  <img src="./banner-light.svg" alt="Tushar Sinha. I build AI that shows its work." width="100%">
+</picture>
 
-# 👋 Hi, I'm Tushar Sinha
+I'm an AI/ML Engineer at **ClearQuote**, a vehicle inspection platform. I build **CQ Assistant**, the multi-tenant chatbot its customers use to ask questions of their inspection data. I also built the company's **MCP server**, so clients in the US, EU and Australia can query that data from their own chatbots.
 
-🎯 **Data Scientist | Computer Vision & Generative AI Enthusiast | Building Smart AI Pipelines**
+Outside work I build computer vision systems and tools that make AI easier to inspect.
 
----
+[LinkedIn](https://www.linkedin.com/in/tushar-sinha-914883246/) · [tushar.sinha.435@gmail.com](mailto:tushar.sinha.435@gmail.com) · Kota, India
 
-## 🚀 About Me
-I'm a passionate learner exploring the intersection of **Machine Learning, Computer Vision**, and **Generative AI**.  
-From detecting volleyball players on the court 🏐 to extracting structured text from complex documents 📄, I love turning unstructured data into intelligent insights.
+## EXplodium: see why Claude Code did that
 
-Currently, I’m focusing on:
-- ⚙️ Automating multi-page document understanding using GPT-based models  
-- 🧠 Building image-text hybrid models for contextual reasoning  
-- 📊 Applying ML techniques to real-world analytics and vision problems  
+<a href="https://github.com/Tusha435/EXplodium">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./explodium-dark.png">
+    <img src="./explodium-light.png" alt="EXplodium dashboard: a timeline of one Claude Code session, with lanes for you, the model, tools, network and problems" width="100%">
+  </picture>
+</a>
 
----
+A coding agent makes dozens of decisions you never see. [**EXplodium**](https://github.com/Tusha435/EXplodium) records each one on a live local dashboard: what Claude Code did, the reasoning behind it, how long it took and what it cost. When a prompt stalls, it shows where and drafts a leaner one.
 
-## 💻 Tech Stack
+It needs Python 3.9+ and nothing else. No packages, no proxying your traffic.
 
-| Domain | Tools & Frameworks |
-|:--|:--|
-| **Programming** | Python, JavaScript |
-| **Machine Learning** | TensorFlow, Keras, Scikit-learn |
-| **Computer Vision** | YOLOv10, RDETR, Detectron2, OpenCV |
-| **Generative AI** | GPT-4/5, LangChain, OpenAI API |
-| **Data & Analysis** | Pandas, NumPy, Matplotlib |
-| **Other Tools** | Streamlit, Flask, Jupyter, Git, JSON Schema |
+```bash
+git clone https://github.com/Tusha435/EXplodium
+python3 EXplodium/install.py /path/to/your/project
+```
 
----
+## More things I've built
 
-## 🧩 Featured Projects
+| Project | What it does | The interesting part |
+|:--|:--|:--|
+| [**Volleyball Analysis**](https://github.com/Tusha435/Volleyball-Analysis) | Tracks players, referees and the ball in match video, and sorts players into teams | The camera moves, so it estimates a homography between frames to keep the net and referee zones in place. Kalman filters and Hungarian matching hold the IDs |
+| [**Project Screens**](https://github.com/Tusha435/Project_Screens) | A story reader that illustrates only the moments that matter, starting with Deep Blue vs Kasparov | It scores every paragraph, then shows fewer pictures as you read on. A "Why?" view explains each choice |
+| [**Agentic Problem Solver**](https://github.com/Tusha435/Agentic_Problem_Solver) | Streams Class 9 maths solutions step by step, like a teacher at a whiteboard | Classifier, planner, solver and teacher stages, with SymPy doing the algebra. Works without an API key |
+| [**Ultimate RAG**](https://github.com/Tusha435/Ultimate_RAG) | Searches technical PDFs, including their formulas, tables and diagrams | Meaning, keyword and formula searches run separately, then rank fusion merges the results |
+| [**NOVA**](https://github.com/Tusha435/nova-tshirt-studio) | Turns a text prompt into a T-shirt design you can see in 3D and try on from a photo | Two LangChain tools behind an agent, with a React Three Fiber storefront |
+| [**Spark vs Blaze**](https://github.com/Tusha435/JUMD) | A two-player stick-figure fighting game in the browser | About 1,500 lines of plain JavaScript, with no game engine |
 
-### 🏐 **Volleyball Motion Detection (YOLOv10 vs RDETR)**
-- Compared **YOLOv10x** and **RDETR** models for volleyball player movement tracking.  
-- Built comparative charts analyzing detection accuracy, inference speed, and bounding box precision.  
-- Tech: *PyTorch, OpenCV, YOLOv10, RDETR, Matplotlib*.
+## What I work with
 
----
+**LLM systems:** LangGraph, LangChain, RAG, MCP, ChromaDB, FAISS<br>
+**Computer vision:** PyTorch, YOLO, RT-DETR, SAM 2, OpenCV, DeepSORT, ByteTrack<br>
+**Backend and data:** Python, FastAPI, Flask, PostgreSQL, ClickHouse, Docker, Azure
 
-### 📘 **Smart Multi-Page OCR + GPT Extractor**
-- Designed a **sliding window** pipeline to handle text across multi-page scanned documents.  
-- Extracted and structured data into JSON format with fields like:
-  ```json
-  {
-    "q_text": "",
-    "options": [],
-    "p_text": "",
-    "solution": "",
-    "subject": "",
-    "q_type": "",
-    "ans_type": ""
-  }
+## Before this
 
+Before ClearQuote I was a Junior Data Scientist at Motion Education, where I built RAG chatbots for more than 10,000 students. I've also worked as a data analyst at Coditro and a software engineer at Sony India Software Center.
 
-* Integrated GPT for context-aware reasoning and MathML formatting.
-* Tech: *Python, OpenAI API, Detectron2, Pillow, OCR*.
-
-
-
-### 🧠 **Deep Learning with TensorFlow & Keras**
-
-* Completed IBM’s **Deep Learning Specialization on Coursera**.
-* Covered topics like CNNs, transfer learning, and sequential model tuning.
-* Applied learnings in custom vision classification pipelines.
-
-
-
-### 📊 **Sentiment and Topic Analyzer**
-
-* Created a sentiment classifier for company news headlines.
-* Extracted **positive/negative/neutral** tone and visualized insights.
-* Tech: *HuggingFace Transformers, Pandas, Matplotlib*.
-
-
-
-## 🧩 Other Highlights
-
-*  Conducted multiple ML concept refreshers (Feature Scaling, Gradient Descent, Activation Functions).
-*  Experimented with **API migration** for OpenAI SDK and real-time GPT pipelines.
-*  Created an **RAG architecture** to access the information asap
-
-
-
-
-## 🌱 Currently Learning
-
-* Multi-agent AI systems
-* Vision-Language Transformers (VLMs)
-* Efficient finetuning with LoRA and QLoRA
-
-
-
-## 📝 Find Me Online
-
-🌐 [LinkedIn](https://www.linkedin.com/in/tushar-sinha-914883246/)
-📫 Reach me at: **[tushar.sinha.435@gmail.com](mailto:tushar.sinha.435@gmail.com)**
-
-
-
-> *“AI won’t replace humans — but humans who use AI will replace those who don’t.”*
-
-⭐ If you like my work, don’t forget to **star my repositories** and connect for collaborations!
-
-
-
+If you're working on agents, tracking or making AI easier to inspect, [email me](mailto:tushar.sinha.435@gmail.com).
