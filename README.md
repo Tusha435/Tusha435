@@ -61,6 +61,45 @@ python3 EXplodium/install.py /path/to/your/project
 - **VERBA:** a physics sandbox game where you write rules in plain language and an LLM compiles them into the world.
 - **Knowing when to stop:** an experiment that ends an LLM's answer when its end-of-text probability spikes. It cut output by about 27% on Qwen2.5-0.5B and 81% on SmolLM2-360M. I haven't published a quality comparison yet.
 
+## Everything else
+
+<details>
+<summary><b>Smaller builds, take-home projects, data analysis and coursework</b></summary>
+
+**Smaller builds**
+
+- [**Student AI Companion**](https://github.com/Tusha435/Student_AI_Companion): a support chatbot concept for school students, with mood tracking and crisis detection.
+- [**Data Science Interview Prep**](https://github.com/Tusha435/DataScience_Interview_Prep): a Next.js app for collecting interview questions, sharing solutions and bookmarking them.
+- [**Esthetic Image Cropper**](https://github.com/Tusha435/Esthetic_Image_Cropper): crop any shape out of a photo, then add effects such as oil painting, neon or comic.
+- [**DSA Patterns Guide**](https://github.com/Tusha435/Claude_Data_Structure_and_Algorithm_Guide): common algorithm patterns with Python implementations.
+- [**Portfolio**](https://github.com/Tusha435/Portfolio): a Next.js portfolio site with case-study pages.
+- [**The Blooming Portfolio**](https://github.com/Tusha435/Portfolio_No_1): an animated portfolio you navigate through a flower menu.
+
+**Take-home projects**
+
+- [**Wellness Q&A Agent**](https://github.com/Tusha435/ASSIGNMENT_NOV_1): a four-step LangGraph RAG agent with its own evaluation script.
+- [**News Classifier**](https://github.com/Tusha435/Ten_Times_Online_Assignment): collects news articles, sorts them by topic with spaCy and stores them in PostgreSQL.
+- [**Chat with a Page or PDF**](https://github.com/Tusha435/Hygwell_Assignment): a FastAPI service that answers questions from a web page or PDF, plus a web traffic analysis.
+- [**Colon Cancer Classification**](https://github.com/Tusha435/Biodesign-Innovation-Solution-Assignment): classification models on colon cancer data, explained with SHAP.
+- [**Retail Sales Analysis**](https://github.com/Tusha435/RocketPay_Assignment): customer value, purchase frequency and sales trends.
+- [**Recipe Data Analysis**](https://github.com/Tusha435/Rapidious_Assignment): cleaning and exploring a large recipe dataset.
+
+**Data analysis**
+
+- [**Google Advanced Data Analytics**](https://github.com/Tusha435/Google_Advance_Data_Analytics): course projects, including the Salifort Motors capstone and TikTok video classification.
+- [**Power BI Dashboards**](https://github.com/Tusha435/PowerBi-Dashboards): dashboards on staff attrition, consumer complaints, Zomato and more.
+- [**CodeForge Internship**](https://github.com/Tusha435/TDS-AVENUE-CODEFORGE): fraud detection, plus Titanic, Iris and Indian film analysis.
+- [**GRIP Internship**](https://github.com/Tusha435/Grip_DataScience_BusinessAnalyst_Internship): exploratory analysis of the Iris dataset.
+
+**Foundations**
+
+- [**Machine Learning Projects**](https://github.com/Tusha435/Machine_learning_projects): regression, KNN, SVM, K-means and TensorFlow exercises.
+- [**NLP Basics**](https://github.com/Tusha435/NLP_Basics): stemming, lemmatisation, named entities and rule-based sentiment.
+- [**Python Assignments**](https://github.com/Tusha435/Assignments): a month of Python, NumPy and regex practice, with solutions.
+- [**First Python Exercises**](https://github.com/Tusha435/My_Assignments): where it started.
+
+</details>
+
 ## What I work with
 
 **LLM systems:** LangGraph, LangChain, RAG, MCP, ChromaDB, FAISS<br>
