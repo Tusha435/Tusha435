@@ -3,7 +3,7 @@
   <img src="./banner-light.svg" alt="Tushar Sinha. I build AI that shows its work." width="100%">
 </picture>
 
-I'm an AI/ML Engineer at **ClearQuote**, a vehicle inspection platform. I build **CQ Assistant**, the multi-tenant chatbot its customers use to ask questions of their inspection data. I also built the company's **MCP server**, so clients in the US, EU and Australia can query that data from their own chatbots.
+I'm an AI/ML Engineer at **ClearQuote**, a vehicle inspection platform. I build **CQ Assistant**, the multi-tenant chatbot its customers use to ask questions of their inspection data. I also built the company's **MCP server**, so clients can query that data from their own chatbots.
 
 Outside work I build computer vision systems and tools that make AI easier to inspect.
 
@@ -109,6 +109,6 @@ python3 EXplodium/install.py /path/to/your/project
 
 ## Before this
 
-Before ClearQuote I was a Junior Data Scientist at Motion Education, where I built RAG chatbots for more than 10,000 students. I've also worked as a data analyst at Coditro and a software engineer at Sony India Software Center.
+Before ClearQuote I was a Junior Data Scientist at Motion Education, where I built RAG chatbots for students. I've also worked as a data analyst at Coditro and a software engineer at Sony India Software Center.
 
 If you're working on agents, tracking or making AI easier to inspect, [email me](mailto:tushar.sinha.435@gmail.com).
